@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartQuiz - Questions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">SmartQuiz</div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <div class="quiz-container">
+    <div id="quiz">
+      <div id="question-container"></div>
+      <div id="options"></div>
+      <button id="next-btn" class="btn">Next</button>
+    </div>
+    <div id="result" class="hidden"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("nav-links");
+    hamburger.onclick = () => navLinks.classList.toggle("show");
+  </script>
+</body>
+</html>
